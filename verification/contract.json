@@ -1,0 +1,8 @@
+{
+  "scope": "128 个键的内存表，按版本比较后写入，支持双项原子批次、空值和删除。全局递增版本，不持久化。",
+  "domain": "同键更新、版本匹配与失败批次回滚。",
+  "mutant": [
+    "    if expected != version { return false; }",
+    "    if expected == version { return false; }"
+  ]
+}
