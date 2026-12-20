@@ -1,6 +1,6 @@
 package {
     name = "kv_memory"
-    version = "0.2.0"
+    version = "0.2.1"
     license = "MIT"
     edition = "2026"
     description = "K0622 K 有界内存键值库 (数据与存储 / 键值存储)"
